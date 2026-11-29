@@ -523,7 +523,97 @@ name, marks = "sam" , "20"
 #         print("X",end=" ")
 #     print()
 
-for outer in range (1,6):
-    for inner in range (outer):
-        print(f"{outer}",end="")
-        print() 
+# for outer in range (1,6):
+#     for inner in range (outer):
+#         print(f"{outer}",end="")
+#         print() 
+
+# for outer in range(1,6):
+#     for inner in range(1,5):
+#         print("min",outer,"sec",inner)
+
+# for outer in range(1,6):
+#     for inner in range(1,6):
+#         print("x",end="")
+
+# for outer in range(1,6):
+#     for inner in range(outer):
+#         print("X",end=" ")
+#     print()
+
+# for outer in range(1,6):
+#     for inner in range(1,outer):
+#         print(f"{inner}",end=" ")
+#     print()
+
+# counter =1
+# for outer in range(6,0,-1):
+#     for inner in range(1,outer+1):
+#         print(f"{counter}",end=" ")
+#         counter+=1  
+#     print()
+
+# for outer in range(6,1,-1):
+#     for sp in range(6-outer):
+#         print("  ",end="")
+#     for st in range(outer):
+#         print("x ", end="")
+#     print()
+
+# rows = 5
+# for i in range(1, rows + 1 ):
+#     for j in range(rows - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("* ", end="")
+        
+#     print()
+
+# rows = 5
+# for i in range(rows, 0, -1):
+#     for j in range(rows - i):
+#         print(" ", end="")
+#     for k in range(2 * i - 1):
+#         print("* ", end="")
+        
+#     print()
+
+# for outer in range(1,6):
+#     for sp in range(5-outer):
+#         print("  ",end="")
+#     for inner in range (2*outer-1):
+#         print("X",end=" ");
+#     print()
+# for outer in range(6,0,-1):
+#     for sp in range(6-outer):
+#         print("  ",end="")
+#     for inner in range (2*outer-1):
+#         print("X",end=" ");
+#     print()
+
+# for i in range(5):
+#     for j in range(5):
+#         if i==0 or i==4 or j==0 or j==4:
+#             print("x ",end="")
+#         else:
+#             print("  ",end="")
+#     print()
+
+
+# for i in range(5):
+#     for j in range(i + 1):
+#         if i == 4 or j == 0 or j == i:
+#             print("x ", end="")
+#         else:
+#             print("  ", end="")
+#     print()
+
+# for outer in range(1,6):
+#     for sp in range(5- outer):
+#         print(" ", end="")
+#     for inner in range(2*outer-1):
+#         if inner == 0 or inner == (2 * outer - 2) or outer == 5:
+#             print("X", end="")
+#         else:
+#             print(" ", end="")
+#     print()
