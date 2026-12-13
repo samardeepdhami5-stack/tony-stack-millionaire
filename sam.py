@@ -617,3 +617,91 @@ name, marks = "sam" , "20"
 #         else:
 #             print(" ", end="")
 #     print()
+
+# student = ('samar',18,"fsd",88);
+# student1 = ('samar',18,"fsd",88);
+# student1[0]='sam'
+# print(student,student1)
+
+# int1=(10,20,30,40,60,70);
+# st=(10)
+# st[0]=60
+# print(type(st))
+
+# print(int[0])
+# print(int[-1])
+
+# tuple
+# print(int[1:4]);
+# print(int[:4]);
+# print(int[::]);
+# print(int[::2]);
+# print(int[1::-1],"ffff");
+
+# int1 = (10, 20, 30)  
+# x = list(int1)
+# x[0] = 100
+# int1 = tuple(x)
+# print(int1)
+
+# packing
+# stu=("sam",18,"fff");
+# stu="sam",19,"fff";
+# name,age,couse = stu;
+# print(type(stu)) 
+
+# int1 = (10, 20, 30)
+# a, b, c = int1
+# print(a, b, c)  
+
+int1 = (10,20,30,40,50,60,70);
+# arr1=[1,2,3,4];
+# arr1[0]=100;
+
+# stu="sam",33,"dd";
+# name,age,course=stu;
+# print(name,age,course);
+# a,b,*c=int1
+
+# print(a,b,c)
+# print(type(stu))
+
+# len, max, min, sum, sorted, tuple, any, all
+# int1 = [40, 10, 30, 20]
+
+# print(len(int1))
+# print(max(int1))
+# print(min(int1))
+# print(sum(int1))
+# print(sorted(int1))
+# print(tuple(int1))
+# print(any(int1))
+# print(all(int1))   
+# print(int1.count(0))
+# print(int1.index(0))
+
+# member ship operator
+# in, not in
+
+# print(100 in int1)
+# print(100 not in int1)
+
+t1=(10,20,30);
+t2=(40,50,60);
+t3=t1+t2
+print(t3)
+
+# nested list
+# nlist = [(1,2),(3,4),(5,6)]
+# print(nlist)
+# print(nlist[0][1]) 
+
+# # iterate
+# for i in nlist:
+#     for j in i:
+#         print(j)
+
+i =0;
+while i <len(t3):
+    print(t3[i])
+    i=i+1
